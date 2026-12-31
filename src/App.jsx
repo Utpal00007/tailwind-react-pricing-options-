@@ -2,8 +2,13 @@ import { Suspense } from "react";
 import "./App.css";
 import NavBar from "./components/NavBar/NavBar.jsx";
 import PricingOptions from "./components/PricingOptions/PricingOptions";
+import ResultsChart from "./components/ResultsChart/ResultsChart.jsx";
+import axios from "axios";
+import MarksChart from "./components/MarksChart/MarksChart.jsx";
 
 const pricingPromise = fetch("/pricingData.json").then((res) => res.json());
+
+const marksPromise = axios.get("/marks.json");
 
 function App() {
   return (
@@ -19,6 +24,14 @@ function App() {
         >
           {" "}
           <PricingOptions pricingPromise={pricingPromise}></PricingOptions>
+        </Suspense>
+        <ResultsChart> </ResultsChart>
+        <Suspense
+          fallback={
+            <span className="loading loading-spinner loading-lg"></span>
+          }
+        >
+          <MarksChart marksPromise={marksPromise}></MarksChart>
         </Suspense>
       </main>
     </>
