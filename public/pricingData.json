@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Basic",
+    "price": 1000,
+    "description": "Perfect for beginners who want to build a healthy lifestyle and start their fitness journey.",
+    "features": [
+      "Access to gym equipment",
+      "Locker room access",
+      "Basic workout guidance",
+      "Regular gym hours",
+      "Cardio equipment access",
+      "Strength training equipment",
+      "Free drinking water",
+      "Basic fitness assessment",
+      "Stretching area access",
+      "Member support"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Standard",
+    "price": 2000,
+    "description": "Ideal for fitness enthusiasts who want professional guidance and a complete workout experience.",
+    "features": [
+      "All Basic plan features",
+      "Unlimited gym access",
+      "Group fitness classes",
+      "Personalized workout plan",
+      "Monthly fitness assessment",
+      "Nutrition guidance",
+      "Yoga and meditation classes",
+      "Zumba classes",
+      "Fitness progress tracking",
+      "Priority class booking"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Premium",
+    "price": 3500,
+    "description": "The ultimate fitness experience with personal training, advanced facilities, and exclusive member benefits.",
+    "features": [
+      "All Standard plan features",
+      "Personal trainer sessions",
+      "Advanced nutrition plan",
+      "24/7 gym access",
+      "Body composition analysis",
+      "Sauna and steam room access",
+      "Swimming pool access",
+      "Dedicated fitness coach",
+      "Weekly fitness assessment",
+      "Exclusive member discounts"
+    ]
+  }
+]
